@@ -1,0 +1,3 @@
+# Upstream checks out every text file with CRLF (root .gitattributes: eol=crlf); the scripts, Mayhemfiles,
+# harnesses and test PDFs here must stay byte-exact (LF), so no conversion applies under mayhem/.
+* -text

@@ -1,0 +1,11 @@
+project: savantenvs/PDF4QT
+target: pdf-text-extract
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pdf-text-extract/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_text_extract
+    libfuzzer: true
+    timeout: 30
+    env:
+      QT_QPA_PLATFORM: offscreen

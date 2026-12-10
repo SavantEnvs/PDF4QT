@@ -1,0 +1,37 @@
+%PDF-1.7
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /AcroForm << /Fields [] /XFA 5 0 R >> /NeedsRendering true >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 0 >>
+stream
+
+endstream
+endobj
+5 0 obj
+<< /Length 1040 >>
+stream
+<?xml version="1.0" encoding="UTF-8"?>
+<xdp:xdp xmlns:xdp="http://ns.adobe.com/xdp/"><template xmlns="http://www.xfa.org/schema/xfa-template/3.3/"><subform name="form1" layout="tb" locale="en_US"><pageSet><pageArea name="Page1" id="Page1"><contentArea x="0.25in" y="0.25in" w="8in" h="10.5in"/><medium stock="letter" short="8.5in" long="11in"/></pageArea></pageSet><subform w="8in" h="10in" layout="tb"><field name="TextField1" w="62mm" h="9mm"><ui><textEdit/></ui><font typeface="Arial" size="10pt"/><border><edge/></border><caption reserve="20mm"><value><text>Name</text></value></caption><value><text>abc</text></value></field><draw name="Text1" w="50mm" h="10mm"><value><text>Hello XFA</text></value><font typeface="Arial"/></draw><field name="Check1" w="10mm" h="10mm"><ui><checkButton/></ui><items><integer>1</integer><integer>0</integer></items></field></subform></subform></template><datasets xmlns:xfa="http://www.xfa.org/schema/xfa-data/1.0/"><xfa:data><form1><TextField1>hello</TextField1></form1></xfa:data></datasets></xdp:xdp>
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000123 00000 n 
+0000000180 00000 n 
+0000000267 00000 n 
+0000000316 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1408
+%%EOF

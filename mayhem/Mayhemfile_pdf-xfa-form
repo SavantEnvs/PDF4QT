@@ -1,0 +1,11 @@
+project: savantenvs/PDF4QT
+target: pdf-xfa-form
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pdf-xfa-form/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_xfa_form
+    libfuzzer: true
+    timeout: 30
+    env:
+      QT_QPA_PLATFORM: offscreen

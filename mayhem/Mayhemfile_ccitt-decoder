@@ -1,0 +1,11 @@
+project: savantenvs/PDF4QT
+target: ccitt-decoder
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ccitt-decoder/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ccitt
+    libfuzzer: true
+    timeout: 30
+    env:
+      QT_QPA_PLATFORM: offscreen
