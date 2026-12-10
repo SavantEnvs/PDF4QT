@@ -1,0 +1,11 @@
+project: savantenvs/PDF4QT
+target: jbig2-decoder
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/jbig2-decoder/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_jbig2
+    libfuzzer: true
+    timeout: 30
+    env:
+      QT_QPA_PLATFORM: offscreen

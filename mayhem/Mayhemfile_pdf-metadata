@@ -1,0 +1,11 @@
+project: savantenvs/PDF4QT
+target: pdf-metadata
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pdf-metadata/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_metadata
+    libfuzzer: true
+    timeout: 30
+    env:
+      QT_QPA_PLATFORM: offscreen

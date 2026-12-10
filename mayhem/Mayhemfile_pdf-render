@@ -1,0 +1,11 @@
+project: savantenvs/PDF4QT
+target: pdf-render
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pdf-render/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_render
+    libfuzzer: true
+    timeout: 30
+    env:
+      QT_QPA_PLATFORM: offscreen

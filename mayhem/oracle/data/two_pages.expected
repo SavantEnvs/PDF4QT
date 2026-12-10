@@ -1,0 +1,7 @@
+read=ok
+pages=2
+page0=612x792
+page1=300x400
+text=Page 1 Hello Fuzzing World Page 2 Second page
+render=100x50 dark=yes
+roundtrip=ok pages=2

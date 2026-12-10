@@ -1,0 +1,11 @@
+project: savantenvs/PDF4QT
+target: pdf-reader
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pdf-reader/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_document_reader
+    libfuzzer: true
+    timeout: 30
+    env:
+      QT_QPA_PLATFORM: offscreen
